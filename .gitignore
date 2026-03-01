@@ -1,0 +1,81 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+.env
+
+# typescript
+*.tsbuildinfo
+
+# IDE and OS
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+Thumbs.db
+.DS_Store
+
+# Native Build Artifacts (General)
+build/
+bin/
+obj/
+out/
+
+# Android-specific (when not ignoring the entire folder)
+android/.gradle/
+android/build/
+android/app/build/
+android/.kotlin/
+android/local.properties
+android/generated/
+android/*.jks
+android/*.p8
+android/*.p12
+android/*.key
+
+# iOS-specific (when not ignoring the entire folder)
+ios/build/
+ios/Pods/
+ios/.xccheckout
+ios/*.mode1v3
+ios/*.mode2v3
+ios/*.perspectivev3
+ios/DerivedData/
+ios/*.moved-aside
+ios/Index/
+ios/*.pbxuser
+ios/*.perspectivev3
+ios/*.xcuserstate

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "859062740520",
+    "project_id": "zippyzip-f66b7",
+    "storage_bucket": "zippyzip-f66b7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:859062740520:android:b93d6c3d9bd66b4a66771d",
+        "android_client_info": {
+          "package_name": "com.zippy.game"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHZs4tra6H1Kr1AYxRPJPjMkEE3OTSV6M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

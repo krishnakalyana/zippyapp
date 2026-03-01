@@ -1,0 +1,39 @@
+{
+  "name": "zipgame",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "android-local": "cross-env JAVA_HOME=\"C:\\Program Files\\Android\\Android Studio\\jbr\" npm run android",
+    "ios": "expo run:ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@react-native-firebase/app": "^23.8.6",
+    "@react-native-firebase/auth": "^23.8.6",
+    "@react-native-firebase/firestore": "^23.8.6",
+    "babel-preset-expo": "~55.0.8",
+    "expo": "~55.0.4",
+    "expo-build-properties": "~55.0.9",
+    "expo-dev-client": "~55.0.10",
+    "expo-haptics": "~55.0.8",
+    "expo-status-bar": "~55.0.4",
+    "lucide-react-native": "^0.575.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "react-native": "0.83.2",
+    "react-native-reanimated": "4.2.1",
+    "react-native-share": "^12.2.5",
+    "react-native-svg": "15.15.3",
+    "react-native-view-shot": "^4.0.3",
+    "react-native-web": "^0.21.0"
+  },
+  "private": true,
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-native": "^0.73.0",
+    "cross-env": "^10.1.0",
+    "typescript": "^5.9.3"
+  }
+}
